@@ -9,7 +9,9 @@ This project implements an AI-powered support agent for **OrbitDesk**, a fiction
 The application accepts natural language questions, retrieves relevant information from the provided knowledge base using semantic search, and generates structured JSON responses based solely on the supplied documentation.
 
 ---
+## Architecture Diagram
 
+![OrbitDesk Support Agent Architecture](architecture_diagram.png)
 ## Features
 
 * Semantic document retrieval using FAISS
